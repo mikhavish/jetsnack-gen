@@ -1,0 +1,7 @@
+node_modules/
+.env
+apk/
+reports/allure-results/
+reports/screenshots/
+wdio-logs/
+*.log
